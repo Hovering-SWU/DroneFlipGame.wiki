@@ -84,4 +84,4 @@ $sql = "INSERT INTO score(score1) VALUES($num)"; //받아온 num값을 score 테
 (생략)
 ```
 예) https://hovering.run.goorm.io/hovering/insert_score1.php?num=12 에 접속하면 12가 score1의 값으로 저장됨<br><br>
-아두이노에서는 `hovering.run.goorm.io` `GET /hovering/insert_score1.php?num=(숫자) HTTP/1.1` 이용해 접속(참고: https://turtleshell.kr/53)
+아두이노에서는 `hovering.run.goorm.io` `GET /hovering/insert_score1.php?num=(숫자) HTTP/1.1` 이용해 접속 (참고: https://turtleshell.kr/53)
